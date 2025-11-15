@@ -1,0 +1,11 @@
+請將您的圖片放入此資料夾：
+
+專案圖片：
+- project1.jpg - Power Point Design 專案圖片
+- project2.jpg - 學校網路設計 UI 專案圖片  
+- project3.jpg - 專題報告及書籍製作專案圖片
+  建議尺寸：至少 1200x750 像素（16:10 比例）
+
+工作地點照片：
+- workplace.jpg - Pas Normal Studios Taipei 工作地點照片
+  建議尺寸：至少 1920x1080 像素
